@@ -1,0 +1,33 @@
+.docked-workspace {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 1px minmax(0, 1fr);
+    grid-template-rows: auto minmax(0, 1fr);
+    gap: .75rem;
+}
+.split-divider { grid-column: 2; grid-row: 1 / 3; background: #ccd5dc; }
+.workspace-tabs { display: flex; overflow-x: auto; grid-row: 1; }
+.left-tabs, .left-empty { grid-column: 1; }
+.right-tabs, .right-empty { grid-column: 3; }
+.workspace-empty { grid-row: 2; place-items: center; }
+.workspace-panel { min-width: 0; overflow: auto; }
+.workspace-tab {
+    padding: .7rem .9rem;
+    white-space: nowrap;
+    background: transparent;
+    border: 0;
+    border-bottom: 3px solid transparent;
+    cursor: grab;
+    touch-action: none;
+}
+.workspace-tab.selected { border-bottom-color: #087b76; }
+.workspace-dragging { opacity: .45; }
+.workspace-drag-preview {
+    position: fixed;
+    z-index: 1000;
+    pointer-events: none;
+    background: #17374b;
+    color: white;
+    padding: .5rem;
+}
+.workspace-drop-before { box-shadow: inset 3px 0 #087b76; }
+.workspace-drop-end { box-shadow: inset -3px 0 #087b76; }
