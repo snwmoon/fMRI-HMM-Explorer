@@ -1,10 +1,5 @@
-numpy
+numpy>=1.20
 scipy
 scikit-learn>=1.1
 hmmlearn
 dash>=2.16
-nibabel
-nilearn
-joblib
-threadpoolctl
-tqdm

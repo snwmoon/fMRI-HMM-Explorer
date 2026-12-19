@@ -4,7 +4,7 @@ How do patterns of brain activity change as people recall memories evoked by mus
 
 ## Model fitting
 
-[fit_gaussian_HMM.py](src/fit_gaussian_HMM.py) aligns voxels shared across runs, filters unusable signals and reduces dimensionality with PCA or spatial ICA. It standardizes each run separately and fits a grid of Gaussian HMMs over component and state counts. For each pair, it selects the highest-likelihood restart that passes convergence and occupancy checks. Run boundaries remain separate throughout fitting and decoding.
+[fit_gaussian_HMM.py](src/fit_gaussian_HMM.py) takes masked fMRI runs with matching voxel columns, filters unusable signals and reduces dimensionality with PCA or spatial ICA. It standardizes each run separately and fits a grid of Gaussian HMMs over component and state counts. For each pair, it selects the highest-likelihood restart that passes convergence and occupancy checks. Run boundaries remain separate throughout fitting and decoding.
 
 ## HMM Explorer
 
